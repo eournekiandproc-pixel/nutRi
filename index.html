@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriLife — питание и здоровье</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">NutRi</div>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="bmi.html">ИМТ</a>
+      <a href="calories.html">Калории</a>
+      <a href="#quiz">Викторина</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+    <h1>Здоровое питание начинается с тебя</h1>
+
+    <p>
+      Узнай больше о своём организме, рассчитай индекс массы тела
+      и определи примерную суточную потребность в калориях.
+      Маленькие шаги помогают формировать полезные привычки.
+    </p>
+
+    <div class="buttons">
+      <a class="btn" href="bmi.html">Рассчитать ИМТ →</a>
+      <a class="btn secondary" href="calories.html">Рассчитать калории</a>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- MAIN TOOLS -->
+
+    <h2>Инструменты для твоего здоровья</h2>
+
+    <p>Выбери нужный калькулятор — он откроется на отдельной странице.</p>
+
+    <div class="cards">
+
+      <article class="card">
+        <img src="broccoli.jpg" class="card-img" alt="Брокколи">
+
+        <h3>Индекс массы тела</h3>
+
+        <p>
+          Рассчитай ИМТ по росту и весу и ознакомься
+          с ориентировочной категорией результата.
+        </p>
+
+        <a href="bmi.html">Открыть калькулятор →</a>
+      </article>
+
+      <article class="card">
+        <img src="avocado.jpg" class="card-img" alt="Авокадо">
+
+        <h3>Суточные калории</h3>
+
+        <p>
+          Получи оценку энергозатрат с учётом возраста,
+          параметров тела и физической активности.
+        </p>
+
+        <a href="calories.html">Открыть калькулятор →</a>
+      </article>
+
+      <article class="card">
+        <img src="salad.jpg" class="card-img" alt="Салат">
+
+        <h3>Полезные привычки</h3>
+
+        <p>
+          Добавляй в рацион разнообразные продукты,
+          овощи, фрукты и источники белка.
+        </p>
+
+        <a href="#tips">Читать советы ↓</a>
+      </article>
+
+    </div>
+
+    <!-- HEALTH TIPS -->
+
+    <section id="tips" class="tips-section">
+
+      <h2>Основы сбалансированного питания</h2>
+
+      <div class="tips">
+        <p>🥦 Включай в рацион разнообразные овощи и фрукты.</p>
+        <p>💧 Пей воду регулярно, ориентируясь на жажду и свои потребности.</p>
+        <p>🍳 Получай белки, жиры и углеводы из разнообразных продуктов.</p>
+        <p>🚶 Выбирай подходящую физическую активность и полноценный отдых.</p>
+      </div>
+
+      <p class="disclaimer">
+        Калькуляторы дают ориентировочные оценки, а не медицинский диагноз.
+        ИМТ не предназначен для самостоятельной оценки детей и подростков.
+      </p>
+
+    </section>
+
+
+    <!-- HEALTH AND NUTRITION QUIZ -->
+
+    <section id="quiz" class="quiz-section">
+
+      <h2> Проверь свои знания о здоровье!</h2>
+
+      <p>
+        Ответь на 5 вопросов о правильном питании
+        и здоровых привычках.
+      </p>
+
+      <div class="quiz-box">
+
+        <div id="questionNumber" class="question-number">
+          Вопрос 1 из 5
+        </div>
+
+        <h3 id="question" class="quiz-question">
+          Какой продукт богат витамином C?
+        </h3>
+
+        <div id="answers" class="quiz-answers"></div>
+
+        <button id="nextBtn" class="btn quiz-next"
+          onclick="nextQuestion()">
+          Следующий вопрос →
+        </button>
+
+        <div id="result">
+
+          <h2 id="score"></h2>
+
+          <p id="message"></p>
+
+          <button class="btn" onclick="restartQuiz()">
+            Пройти ещё раз ↻
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 NutriLife · Питание, баланс и здоровье
+  </footer>
+
+
+  <!-- JAVASCRIPT QUIZ -->
+
+  
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
